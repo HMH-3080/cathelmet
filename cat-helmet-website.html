@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CAT HELMET - خوذة شفافة للقطط من خامة البولي كربونيت المقاوم للكسر، بضمان مدى الحياة. منتج مصري أصلي. اطلب دلوقتي عبر واتساب.">
+<meta name="theme-color" content="#F8F9F6">
+
+<meta property="og:title" content="CAT HELMET | خوذة القطط الشفافة - ضمان مدى الحياة">
+<meta property="og:description" content="خوذة شفافة للقطط من خامة البولي كربونيت المقاوم للكسر، بضمان مدى الحياة. منتج مصري أصلي 100%.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+
+<title>CAT HELMET | خوذة القطط الشفافة - ضمان مدى الحياة</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   DESIGN TOKENS - Light Premium
+   ============================================================ */
+:root {
+  /* Colors - Light & Fresh */
+  --color-bg: #F8F9F6;
+  --color-bg-secondary: #F0F2EC;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-text-primary: #1A1D16;
+  --color-text-secondary: #5A6350;
+  --color-text-muted: #8A9380;
+  --color-accent: #2D7A3E;
+  --color-accent-strong: #3A9A50;
+  --color-accent-dark: #1E4D2B;
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-divider: rgba(0, 0, 0, 0.06);
+
+  /* Typography */
+  --font-display: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  --text-display: clamp(2.5rem, 5.5vw, 3.75rem);
+  --text-h1: clamp(1.75rem, 3.5vw, 2.5rem);
+  --text-h2: clamp(1.375rem, 2.5vw, 1.875rem);
+  --text-h3: clamp(1.0625rem, 1.8vw, 1.25rem);
+  --text-body-lg: 1.125rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.75rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Shadows - Soft & Natural */
+  --shadow-sm: 0 1px 3px rgba(26, 29, 22, 0.06);
+  --shadow-md: 0 4px 20px rgba(26, 29, 22, 0.08);
+  --shadow-lg: 0 12px 40px rgba(26, 29, 22, 0.10);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Container */
+  --container-max: 1200px;
+  --container-padding: clamp(1rem, 4vw, 2rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.75;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg);
+  direction: rtl;
+  text-align: right;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+ul, ol { list-style: none; }
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.section { padding: var(--space-24) 0; }
+@media (max-width: 768px) { .section { padding: var(--space-16) 0; } }
+
+/* ===== HEADER ===== */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(248, 249, 246, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.header__logo {
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: 0.06em;
+  color: var(--color-text-primary);
+}
+.header__logo span { color: var(--color-accent); }
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.header__nav-link {
+  font-size: var(--text-small);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  position: relative;
+}
+
+.header__nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  right: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-accent);
+  transition: width var(--transition-base);
+}
+
+.header__nav-link:hover,
+.header__nav-link:focus { color: var(--color-text-primary); }
+.header__nav-link:hover::after,
+.header__nav-link:focus::after { width: 100%; }
+.header__nav-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.header__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-5);
+  background: var(--color-accent);
+  color: #FFFFFF;
+  font-size: var(--text-small);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+.header__cta:hover {
+  background: var(--color-accent-strong);
+  transform: translateY(-1px);
+}
+.header__cta:active { transform: translateY(0); }
+
+.header__menu-btn {
+  display: none;
+  width: 40px; height: 40px;
+  align-items: center; justify-content: center;
+  color: var(--color-text-primary);
+  border-radius: var(--radius-sm);
+}
+.header__menu-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+    position: absolute;
+    top: 68px; right: 0; left: 0;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-6) var(--container-padding);
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
+    box-shadow: var(--shadow-md);
+  }
+  .header__nav.is-open { display: flex; }
+  .header__nav-link {
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-body);
+  }
+  .header__nav-link::after { display: none; }
+  .header__cta { margin-top: var(--space-4); justify-content: center; }
+  .header__menu-btn { display: flex; }
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding-top: calc(68px + var(--space-32));
+  padding-bottom: var(--space-24);
+  background: var(--color-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.hero__content { max-width: 500px; }
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-accent);
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-6);
+  padding: var(--space-1) var(--space-3);
+  background: rgba(45, 122, 62, 0.08);
+  border: 1px solid rgba(45, 122, 62, 0.15);
+  border-radius: var(--radius-sm);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.6s ease 0.1s forwards;
+}
+
+.hero__badge-dot {
+  width: 6px; height: 6px;
+  background: var(--color-accent);
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.hero__title {
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-6);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.6s ease 0.2s forwards;
+}
+.hero__title em {
+  color: var(--color-accent);
+  font-style: normal;
+}
+
+.hero__desc {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.85;
+  margin-bottom: var(--space-10);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.6s ease 0.3s forwards;
+}
+
+.hero__trust {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  margin-bottom: var(--space-10);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.6s ease 0.35s forwards;
+}
+
+.hero__trust-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.hero__trust-icon {
+  width: 16px; height: 16px;
+  color: var(--color-accent);
+}
+
+.hero__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.6s ease 0.4s forwards;
+}
+
+.hero__visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  animation: fadeIn 0.9s ease 0.3s forwards;
+}
+
+.hero__image {
+  width: 100%;
+  max-width: 540px;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: calc(68px + var(--space-20));
+    padding-bottom: var(--space-16);
+  }
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+    text-align: center;
+  }
+  .hero__content { max-width: 100%; order: 2; }
+  .hero__visual { order: 1; }
+  .hero__image { max-width: 380px; margin: 0 auto; }
+  .hero__actions { justify-content: center; flex-wrap: wrap; }
+  .hero__trust { justify-content: center; flex-wrap: wrap; }
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-8);
+  font-size: var(--text-body);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.btn--primary {
+  background: var(--color-accent);
+  color: #FFFFFF;
+}
+.btn--primary:hover {
+  background: var(--color-accent-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(45, 122, 62, 0.25);
+}
+.btn--primary:active { transform: translateY(0); }
+
+.btn--secondary {
+  background: transparent;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+}
+.btn--secondary:hover {
+  background: var(--color-bg-secondary);
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+.btn__icon { width: 18px; height: 18px; flex-shrink: 0; }
+
+/* ===== TRUST STRIP ===== */
+.trust-strip {
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
+  padding: var(--space-8) 0;
+}
+
+.trust-strip__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.trust-strip__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
+  font-weight: 500;
+}
+
+.trust-strip__icon {
+  width: 20px; height: 20px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .trust-strip__list { gap: var(--space-6); }
+  .trust-strip__item { font-size: var(--text-caption); }
+}
+
+/* ===== PROBLEM SECTION ===== */
+.problem { background: var(--color-bg); }
+
+.problem__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.problem__image {
+  width: 100%;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  box-shadow: var(--shadow-md);
+}
+
+.problem__content { max-width: 480px; }
+
+.problem__title {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-6);
+}
+
+.problem__subtitle {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+  line-height: 1.8;
+}
+
+.problem__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.problem__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.problem__item:hover {
+  border-color: rgba(45, 122, 62, 0.12);
+  box-shadow: var(--shadow-md);
+}
+
+.problem__item-marker {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+
+.problem__item-text {
+  color: var(--color-text-secondary);
+  font-size: var(--text-body);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .problem__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+  .problem__content { max-width: 100%; }
+  .problem__image { aspect-ratio: 16 / 9; }
+}
+
+/* ===== BENEFITS ===== */
+.benefits { background: var(--color-bg-secondary); }
+
+.benefits__header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.benefits__title {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.benefits__subtitle {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+.benefit {
+  padding: var(--space-8);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.benefit:hover {
+  border-color: rgba(45, 122, 62, 0.12);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.benefit__icon {
+  width: 44px; height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(45, 122, 62, 0.08);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-5);
+  color: var(--color-accent);
+}
+
+.benefit__icon svg { width: 20px; height: 20px; }
+
+.benefit__title {
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-3);
+}
+
+.benefit__desc {
+  font-size: var(--text-body);
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+  .benefits__grid { grid-template-columns: 1fr; }
+  .benefits__header { margin-bottom: var(--space-10); }
+}
+
+/* ===== PRODUCT DETAIL ===== */
+.product-detail { background: var(--color-bg); }
+
+.product-detail__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.product-detail__image {
+  width: 100%;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  box-shadow: var(--shadow-lg);
+}
+
+.product-detail__content { max-width: 440px; }
+
+.product-detail__title {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.product-detail__subtitle {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-10);
+  line-height: 1.8;
+}
+
+.product-detail__specs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.spec {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.spec:first-child { padding-top: 0; }
+.spec:last-child { border-bottom: none; padding-bottom: 0; }
+
+.spec__label {
+  font-size: var(--text-caption);
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  min-width: 90px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.spec__value {
+  font-size: var(--text-body);
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+}
+
+.spec__highlight {
+  display: inline-block;
+  margin-top: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  background: rgba(45, 122, 62, 0.08);
+  border: 1px solid rgba(45, 122, 62, 0.12);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+@media (max-width: 900px) {
+  .product-detail__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+  .product-detail__content { max-width: 100%; }
+  .product-detail__image { aspect-ratio: 16 / 9; max-height: 400px; }
+}
+
+/* ===== HOW TO USE ===== */
+.how-to-use { background: var(--color-bg-secondary); }
+
+.how-to-use__header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.how-to-use__title {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.how-to-use__subtitle {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+  margin-bottom: var(--space-12);
+}
+
+.step {
+  text-align: center;
+  padding: var(--space-8) var(--space-6);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.step:hover {
+  border-color: rgba(45, 122, 62, 0.12);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.step__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px; height: 52px;
+  background: var(--color-accent);
+  color: #FFFFFF;
+  font-size: var(--text-h3);
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-5);
+}
+
+.step__title {
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-3);
+}
+
+.step__desc {
+  font-size: var(--text-body);
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+}
+
+.how-to-use__note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  max-width: 640px;
+  margin: 0 auto;
+  padding: var(--space-6);
+  background: rgba(45, 122, 62, 0.04);
+  border: 1px solid rgba(45, 122, 62, 0.10);
+  border-radius: var(--radius-lg);
+}
+
+.how-to-use__note-icon {
+  width: 20px; height: 20px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.how-to-use__note-text {
+  font-size: var(--text-small);
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+  .steps { grid-template-columns: 1fr; }
+  .how-to-use__header { margin-bottom: var(--space-10); }
+}
+
+/* ===== WARRANTY BANNER ===== */
+.warranty {
+  background: var(--color-bg);
+  padding: var(--space-16) 0;
+  position: relative;
+}
+
+.warranty::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-divider), transparent);
+}
+
+.warranty__inner {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.warranty__icon {
+  width: 56px; height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(45, 122, 62, 0.08);
+  border: 1px solid rgba(45, 122, 62, 0.12);
+  border-radius: var(--radius-lg);
+  margin: 0 auto var(--space-6);
+  color: var(--color-accent);
+}
+
+.warranty__icon svg { width: 24px; height: 24px; }
+
+.warranty__title {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.warranty__desc {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--space-8);
+}
+
+.warranty__features {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.warranty__feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.warranty__feature svg {
+  width: 16px; height: 16px;
+  color: var(--color-accent);
+}
+
+/* ===== ORDER CTA ===== */
+.order {
+  background: var(--color-bg);
+  position: relative;
+  padding: var(--space-24) 0;
+}
+
+.order::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-divider), transparent);
+}
+
+.order__inner {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.order__title {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-5);
+}
+
+.order__desc {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-10);
+  line-height: 1.8;
+}
+
+.order__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-divider);
+  padding: var(--space-12) 0;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+}
+
+.footer__logo {
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+  color: var(--color-text-primary);
+}
+.footer__logo span { color: var(--color-accent); }
+
+.footer__copy {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.footer__links {
+  display: flex;
+  gap: var(--space-6);
+}
+
+.footer__link {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+.footer__link:hover { color: var(--color-text-secondary); }
+
+@media (max-width: 640px) {
+  .footer__inner { flex-direction: column; text-align: center; }
+}
+
+/* ===== STICKY MOBILE CTA ===== */
+.sticky-cta {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 90;
+  padding: var(--space-4) var(--container-padding);
+  background: rgba(248, 249, 246, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -4px 20px rgba(26, 29, 22, 0.06);
+}
+
+.sticky-cta__btn {
+  width: 100%;
+  padding: var(--space-4);
+  background: var(--color-accent);
+  color: #FFFFFF;
+  font-size: var(--text-body);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  transition: background var(--transition-fast);
+}
+.sticky-cta__btn:hover { background: var(--color-accent-strong); }
+
+@media (max-width: 768px) {
+  .sticky-cta { display: block; }
+  .order { padding-bottom: calc(var(--space-20) + 60px); }
+}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+.reveal-delay-4 { transition-delay: 0.32s; }
+
+/* ===== KEYFRAMES ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" class="header__logo">CAT <span>HELMET</span></a>
+    <nav class="header__nav" id="mainNav" aria-label="القائمة الرئيسية">
+      <a href="#features" class="header__nav-link">المميزات</a>
+      <a href="#how-to-use" class="header__nav-link">طريقة الاستخدام</a>
+      <a href="#order" class="header__nav-link">اطلب دلوقتي</a>
+      <a href="https://wa.me/201210008001?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20CAT%20HELMET" class="header__cta" target="_blank" rel="noopener">
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        اطلب عبر واتساب
+      </a>
+    </nav>
+    <button class="header__menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        منتج مصري أصلي 100%
+      </span>
+      <h1 class="hero__title">رؤية أوضح.<br>عناية <em>أسهل.</em></h1>
+      <p class="hero__desc">CAT HELMET مصنوع من خامة البولي كربونيت المقاوم للكسر. بيمنح قطتك رؤية واضحة ويساعدك تتعامل معاها بهدوء في كل مرة — سواء قص أظافر، تنظيف، أو زيارة بيطري.</p>
+      <div class="hero__trust">
+        <span class="hero__trust-item">
+          <svg class="hero__trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          ضمان مدى الحياة
+        </span>
+        <span class="hero__trust-item">
+          <svg class="hero__trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          بولي كربونيت مقاوم للكسر
+        </span>
+      </div>
+      <div class="hero__actions">
+        <a href="https://wa.me/201210008001?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20CAT%20HELMET" class="btn btn--primary" target="_blank" rel="noopener">
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          اطلب عبر واتساب
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61583772843914" class="btn btn--secondary" target="_blank" rel="noopener">
+          صفحتنا على فيسبوك
+        </a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <img src="https://kimi-web-img.moonshot.cn/img/i5.walmartimages.com/5d74277d15d44cc7606d2cdc3f04cd388ecb4e04.jpeg" alt="قطة بيضاء ترتدي خوذة CAT HELMET الشفافة" class="hero__image" loading="eager" width="768" height="768">
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST STRIP ===== -->
+<section class="trust-strip" aria-label="معلومات المنتج">
+  <div class="container">
+    <ul class="trust-strip__list">
+      <li class="trust-strip__item">
+        <svg class="trust-strip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        رؤية واضحة 360°
+      </li>
+      <li class="trust-strip__item">
+        <svg class="trust-strip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        فتحات تهوية ممتازة
+      </li>
+      <li class="trust-strip__item">
+        <svg class="trust-strip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+        تثبيت قابل للتعديل
+      </li>
+      <li class="trust-strip__item">
+        <svg class="trust-strip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        بولي كربونيت مقاوم للكسر
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== PROBLEM SECTION ===== -->
+<section class="section problem" id="problem">
+  <div class="container problem__inner">
+    <div class="problem__visual reveal">
+      <img src="https://kimi-web-img.moonshot.cn/img/m.media-amazon.com/edbf13447a9bc2aabbd5cc178bc5a7dd39f56f28.jpg" alt="قطة ترتدي خوذة شفافة للعناية" class="problem__image" loading="lazy" width="350" height="350">
+    </div>
+    <div class="problem__content">
+      <h2 class="problem__title reveal">العناية بقطتك مش لازم تكون معركة.</h2>
+      <p class="problem__subtitle reveal reveal-delay-1">كل صاحب قطة في مصر عارف إن بعض المواقف اليومية ممكن تكون مرهقة للطرفين. مش معنى كده إن القطة عصبية — ده معناها إنها محتاجة تحس بالأمان أكتر.</p>
+      <ul class="problem__list">
+        <li class="problem__item reveal reveal-delay-1">
+          <span class="problem__item-marker" aria-hidden="true"></span>
+          <span class="problem__item-text">قص الأظافر بيتحول لموقف مرهق للقط ولصاحبه على حد سواء.</span>
+        </li>
+        <li class="problem__item reveal reveal-delay-2">
+          <span class="problem__item-marker" aria-hidden="true"></span>
+          <span class="problem__item-text">التنظيف والعناية بالفراء بتصعب لما القطة تحس إنها محاصرة.</span>
+        </li>
+        <li class="problem__item reveal reveal-delay-3">
+          <span class="problem__item-marker" aria-hidden="true"></span>
+          <span class="problem__item-text">بعض إجراءات العناية المنزلية بتتطلب هدوء وتحكم يصعب تحقيقه.</span>
+        </li>
+        <li class="problem__item reveal reveal-delay-4">
+          <span class="problem__item-marker" aria-hidden="true"></span>
+          <span class="problem__item-text">الزيارات البيطرية بتسبب توتر إضافي للقطط الحساسة.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BENEFITS ===== -->
+<section class="section benefits" id="features">
+  <div class="container">
+    <div class="benefits__header reveal">
+      <h2 class="benefits__title">مصمم للراحة والأمان</h2>
+      <p class="benefits__subtitle">كل تفصيلة في CAT HELMET تم اختيارها بعناية. من خامة البولي كربونيت للتصميم الشفاف — كل حاجة ليها لازمتها.</p>
+    </div>
+    <div class="benefits__grid">
+      <article class="benefit reveal reveal-delay-1">
+        <div class="benefit__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3 class="benefit__title">رؤية واضحة 360°</h3>
+        <p class="benefit__desc">التصميم الشفاف بيساعد قطتك تشوف كل حاجة حواليها. ده بيقلل إحساسها بالحبس ويزود راحتها النفسية أثناء الاستخدام.</p>
+      </article>
+      <article class="benefit reveal reveal-delay-2">
+        <div class="benefit__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </div>
+        <h3 class="benefit__title">تهوية ممتازة</h3>
+        <p class="benefit__desc">فتحات تهوية متعددة وموزعة بشكل ذكي عشان الهوا يدخل بشكل طبيعي. مهم جداً في الجو الحار بتاع مصر صيفاً.</p>
+      </article>
+      <article class="benefit reveal reveal-delay-3">
+        <div class="benefit__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+        </div>
+        <h3 class="benefit__title">تثبيت قابل للتعديل</h3>
+        <p class="benefit__desc">ممكن تظبط التثبيت عشان يناسب مختلف أحجام القطط. ثابت ومريح في نفس الوقت، مش هيتحرك ولا هيضايق القطة.</p>
+      </article>
+      <article class="benefit reveal reveal-delay-4">
+        <div class="benefit__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="benefit__title">استخدام متعدد</h3>
+        <p class="benefit__desc">منافع في كل موقف: قص أظافر، تنظيف فراء، استخدام بيطري، أو أي موقف بيحتاج هدوء وتحكم. قطعة واحدة بتغنيك عن كتير.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCT DETAIL ===== -->
+<section class="section product-detail">
+  <div class="container product-detail__inner">
+    <div class="product-detail__visual reveal">
+      <img src="https://kimi-web-img.moonshot.cn/img/i5.walmartimages.com/e7882792d8de88f2f8315c4ca089633a8c18feb1.jpeg" alt="تفاصيل منتج CAT HELMET - خوذة شفافة للقطط" class="product-detail__image" loading="lazy" width="768" height="768">
+    </div>
+    <div class="product-detail__content">
+      <h2 class="product-detail__title reveal">تفاصيل المنتج</h2>
+      <p class="product-detail__subtitle reveal reveal-delay-1">تصميم مدروس لكل تفصيلة. مش بنقول كلام على الفاضي — كل حاجة موجودة قدام عينك.</p>
+      <div class="product-detail__specs">
+        <div class="spec reveal reveal-delay-1">
+          <span class="spec__label">الخامة</span>
+          <div>
+            <span class="spec__value">قشرة من خامة البولي كربونيت الشفافة المقاومة للكسر. خامة متينة وخفيفة في نفس الوقت، مصممة تستحمل الاستخدام اليومي والتنظيف المتكرر.</span>
+            <span class="spec__highlight">مقاوم للكسر</span>
+          </div>
+        </div>
+        <div class="spec reveal reveal-delay-2">
+          <span class="spec__label">التصميم</span>
+          <span class="spec__value">غطاء واقٍ على شكل فقاعة دائرية، بيوفر مساحة كافية حول رأس القطة مع الحفاظ على الرؤية الشفافة من كل الزوايا.</span>
+        </div>
+        <div class="spec reveal reveal-delay-3">
+          <span class="spec__label">التهوية</span>
+          <span class="spec__value">فتحات تهوية متعددة موزعة بشكل استراتيجي عشان تضمن تدفق الهواء الطبيعي. مهم جداً في الجو المصري الحار.</span>
+        </div>
+        <div class="spec reveal reveal-delay-4">
+          <span class="spec__label">التثبيت</span>
+          <span class="spec__value">نظام تثبيت قابل للتعديل حول الرقبة. ممكن تخصص المقاس عشان يناسب قطتك بشكل مريح — مش ضيق أوي ولا فضفاض.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW TO USE ===== -->
+<section class="section how-to-use" id="how-to-use">
+  <div class="container">
+    <div class="how-to-use__header reveal">
+      <h2 class="how-to-use__title">طريقة الاستخدام</h2>
+      <p class="how-to-use__subtitle">ثلاث خطوات بسيطة. سهلة ومش محتاجة خبرة — أي حد ممكن يستخدمها من أول مرة.</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal reveal-delay-1">
+        <span class="step__number" aria-hidden="true">01</span>
+        <h3 class="step__title">افتح التثبيت</h3>
+        <p class="step__desc">افتح نظام التثبيت القابل للتعديل وخليه جاهز لوضعه حول رقبة القطة بهدوء.</p>
+      </article>
+      <article class="step reveal reveal-delay-2">
+        <span class="step__number" aria-hidden="true">02</span>
+        <h3 class="step__title">ضع المنتج برفق</h3>
+        <p class="step__desc">حط الخوذة برفق على رأس القطة. اتأكد إن فتحات التهوية موجهة بشكل صحيح عشان الهوا يدخل.</p>
+      </article>
+      <article class="step reveal reveal-delay-3">
+        <span class="step__number" aria-hidden="true">03</span>
+        <h3 class="step__title">اضبط المقاس</h3>
+        <p class="step__desc">ظبط التثبيت عشان تحصل على ملاءمة مريحة. مش ضيق أوي ولا فضفاض — القطة لازم تتحرك بسهولة.</p>
+      </article>
+    </div>
+    <div class="how-to-use__note reveal">
+      <svg class="how-to-use__note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <p class="how-to-use__note-text">يُستخدم تحت إشراف صاحب الحيوان. لو ظهرت أي علامات عدم راحة أو توتر شديد، توقف عن الاستخدام فوراً.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WARRANTY BANNER ===== -->
+<section class="warranty" id="warranty">
+  <div class="container warranty__inner">
+    <div class="warranty__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    </div>
+    <h2 class="warranty__title reveal">ضمان مدى الحياة</h2>
+    <p class="warranty__desc reveal reveal-delay-1">احنا واثقين في منتجنا لدرجة إننا بنقدم ضمان مدى الحياة على كل قطعة CAT HELMET. لو حصل أي مشكلة في الخامة أو التصنيع — كلمنا وهنبدلهالك فوراً. مش بنبيع ونمشي، احنا هنا معاك.</p>
+    <div class="warranty__features reveal reveal-delay-2">
+      <span class="warranty__feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        استبدال فوري
+      </span>
+      <span class="warranty__feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        بدون أسئلة
+      </span>
+      <span class="warranty__feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        مدى الحياة
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ORDER CTA ===== -->
+<section class="order" id="order">
+  <div class="container order__inner">
+    <h2 class="order__title reveal">جاهز تجعل العناية بقطتك أسهل؟</h2>
+    <p class="order__desc reveal reveal-delay-1">تواصل معانا مباشرة عبر واتساب لطلب CAT HELMET. بنرد بسرعة وبنوصل لأي مكان في مصر.</p>
+    <div class="order__actions reveal reveal-delay-2">
+      <a href="https://wa.me/201210008001?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20CAT%20HELMET" class="btn btn--primary" target="_blank" rel="noopener">
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        اطلب عبر واتساب
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61583772843914" class="btn btn--secondary" target="_blank" rel="noopener">
+        صفحتنا على فيسبوك
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__logo">CAT <span>HELMET</span></div>
+    <p class="footer__copy">منتج مصري أصلي 100% · جميع الحقوق محفوظة © 2025</p>
+    <div class="footer__links">
+      <a href="https://wa.me/201210008001?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20CAT%20HELMET" class="footer__link" target="_blank" rel="noopener">واتساب</a>
+      <a href="https://www.facebook.com/profile.php?id=61583772843914" class="footer__link" target="_blank" rel="noopener">فيسبوك</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== STICKY MOBILE CTA ===== -->
+<div class="sticky-cta" aria-hidden="true">
+  <a href="https://wa.me/201210008001?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20CAT%20HELMET" class="sticky-cta__btn" target="_blank" rel="noopener">
+    <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    اطلب عبر واتساب
+  </a>
+</div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+(function() {
+  'use strict';
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mainNav = document.getElementById('mainNav');
+
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener('click', function() {
+      const isOpen = mainNav.classList.toggle('is-open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      menuBtn.innerHTML = isOpen
+        ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
+        : '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+    });
+
+    mainNav.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        mainNav.classList.remove('is-open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+      });
+    });
+  }
+
+  const revealElements = document.querySelectorAll('.reveal');
+
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '0px 0px -50px 0px',
+      threshold: 0.1
+    });
+
+    revealElements.forEach(function(el) {
+      revealObserver.observe(el);
+    });
+  } else {
+    revealElements.forEach(function(el) {
+      el.classList.add('is-visible');
+    });
+  }
+
+  const header = document.querySelector('.header');
+  window.addEventListener('scroll', function() {
+    const currentScroll = window.pageYOffset;
+    header.style.background = currentScroll > 20
+      ? 'rgba(248, 249, 246, 0.96)'
+      : 'rgba(248, 249, 246, 0.92)';
+  }, { passive: true });
+
+})();
+</script>
+
+</body>
+</html>
